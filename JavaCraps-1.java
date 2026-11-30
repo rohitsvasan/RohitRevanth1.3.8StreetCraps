@@ -20,6 +20,8 @@ public class JavaCraps {
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
+            int dice1 = (int) (Math.random() * 6) + 1; //first casts Math.random() into an integer after multiplication, and then shifts the range
+            int dice2 = (int) (Math.random() * 6) + 1;
             
             
             int comeOutRoll = 7;
