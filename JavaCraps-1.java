@@ -71,7 +71,7 @@ public class JavaCraps {
            String response = input.nextLine();
           
            // TODO 5: String .equals() method
-           // response is what the player typed
+           // response is equated to what the player typed
            // response.equals("yes") checks if they typed yes
            // yes means keepPlaying stays true and it runs another round
            // anything else sets keepPlaying to false and the game ends
